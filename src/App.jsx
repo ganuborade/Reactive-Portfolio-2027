@@ -166,7 +166,7 @@ const projects = [
 const skills = [
   { title: 'Frontend', items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'] },
   { title: 'Backend', items: ['Java', 'Spring Boot', 'SpringDataJPA', 'Microservices', 'Spring MVC', 'Spring Security','Hibernate', 'JPA'] },
-  { title: 'Data & Cloud', items: ['MySQL', 'Oracle SQL', 'AWS', 'Docker'] },
+  { title: 'Data & Cloud', items: ['MySQL', 'Oracle SQL', 'AWS', 'Docker','Linux Commands'] },
   { title: 'Workflow', items: ['Git & GitHub', 'JUnit', 'VS Code', 'Eclipse','Loggers'] },
 ];
 
@@ -299,7 +299,7 @@ function App() {
           <div className="hero-art" aria-label="Portrait of Ganesh Borade">
             <div className="portrait-glow" />
             <span className="portrait-caption portrait-caption--top">THE PERSON<br />BEHIND THE PIXELS</span>
-            <span className="portrait-caption portrait-caption--bottom">BEED, INDIA · 2027</span>
+            <span className="portrait-caption portrait-caption--bottom">HYD, INDIA · 2027</span>
             <div className="orbit orbit--one" />
             <div className="orbit orbit--two" />
             <div className="portrait-frame">
@@ -410,8 +410,8 @@ function App() {
                 work I want to put into the world.
               </p>
               <p>
-                I’m Ganesh Ashok Borade, a Computer Science and Engineering graduate from Beed,
-                Maharashtra. I enjoy working across modern web development and Java technologies,
+                I’m Ganesh Ashok Borade, a Computer Science and Engineering graduate from
+                India. I enjoy working across modern java development and web technologies,
                 and I’m always learning how to make the next idea a little better.
               </p>
               <p>
