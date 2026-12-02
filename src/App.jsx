@@ -26,6 +26,51 @@ const projects = [
   },
   {
     number: '03',
+    title: 'Spring, Spring Boot & Microservices Projects',
+    description:
+      'A collection of practice projects covering Spring, Spring Boot, and microservices, built to understand how real backend applications are structured.',
+    stack: ['Spring', 'Spring Boot', 'Microservices'],
+    category: 'Java',
+    github: 'https://github.com/ganuborade/SpringBoot-projects',
+  },
+  {
+    number: '04',
+    title: 'Advanced Java Projects',
+    description:
+      'Hands-on Advanced Java practice projects exploring server-side web development and database connectivity.',
+    stack: ['Advanced Java', 'Servlets', 'JSP', 'JDBC'],
+    category: 'Java',
+    github: 'https://github.com/ganuborade/AdvanceJava-projects',
+  },
+  {
+    number: '05',
+    title: 'Core Java Projects',
+    description:
+      'Small applications built to apply Core Java concepts such as OOP, collections, and exception handling.',
+    stack: ['Core Java', 'OOP', 'Collections'],
+    category: 'Java',
+    github: 'https://github.com/ganuborade/Java-projects',
+  },
+  {
+    number: '06',
+    title: 'React JS Projects',
+    description:
+      'A set of React practice projects focused on components, state, hooks, and building interactive interfaces.',
+    stack: ['React', 'JavaScript', 'Hooks'],
+    category: 'Frontend',
+    github: 'https://github.com/ganuborade/React-Js-Projects',
+  },
+  {
+    number: '07',
+    title: 'Core Java Basic Programs',
+    description:
+      'A repository of basic Java programs written while building a strong foundation in logic and syntax.',
+    stack: ['Java', 'Core Java', 'Problem Solving'],
+    category: 'Java',
+    github: 'https://github.com/ganuborade/Core-Java-Basic-programs',
+  },
+  {
+    number: '08',
     title: 'Portfolio Website 2.0',
     description:
       'A new portfolio experiment exploring a more polished way to present my work.',
@@ -35,7 +80,7 @@ const projects = [
     live: 'https://ganuborade.github.io/Reactive-Portfolio-2027/',
   },
    {
-    number: '04',
+    number: '09',
     title: 'AutoAttend',
     description:
       'A webcam-based face recognition attendance system designed to make recording student attendance more automatic.',
@@ -46,7 +91,7 @@ const projects = [
     featured: true,
   },
   {
-    number: '05',
+    number: '10',
     title: 'My Village Portal',
     description:
       'A modern community portal that makes local information and services easier to find.',
@@ -56,7 +101,7 @@ const projects = [
     live: 'https://ganuborade.github.io/my-village-portal/',
   },
   {
-    number: '06',
+    number: '11',
     title: 'Portfolio Website 1.0',
     description:
       'An earlier portfolio experiment the ',
@@ -66,7 +111,7 @@ const projects = [
     live: 'https://ganuborade.github.io/portfolio.website2.0/',
   },
  {
-    number: '07',
+    number: '12',
     title: 'Mathur Giri Maharaj Math Sansthan',
     description:
       'A full-stack community portal for events, announcements, galleries, committee members, and financial records.',
@@ -77,7 +122,7 @@ const projects = [
     featured: true,
   },
   {
-    number: '08',
+    number: '13',
     title: 'NexLayar Business Website',
     description:
       'A responsive business website concept for presenting web development services.',
@@ -87,7 +132,7 @@ const projects = [
     live: 'https://ganuborade.github.io/nex_layar/',
   },
   {
-    number: '09',
+    number: '14',
     title: 'Currency Converter',
     description:
       'A compact utility for exploring currency conversion through a simple, approachable interface.',
@@ -97,7 +142,7 @@ const projects = [
     live: 'https://ganuborade.github.io/CurrencyConverterWebsite/',
   },
   {
-    number: '10',
+    number: '15',
     title: 'Simple Interest Calculator',
     description:
       'A practical calculator that turns a familiar formula into a small, easy-to-use web tool.',
@@ -107,7 +152,7 @@ const projects = [
     live: 'https://ganuborade.github.io/Simple-Interest-Calculator/',
   },
   {
-    number: '11',
+    number: '16',
     title: 'Math Portal — Static Edition',
     description:
       'A lightweight, database-free edition of a community portal, made for static GitHub Pages hosting.',
@@ -324,7 +369,7 @@ function App() {
                   </div>
                 </div>
                 <div className="project-card-top">
-                  <span>{project.number} / 10</span>
+                  <span>{project.number} / {projects.length}</span>
                   <span className="project-mark" aria-hidden="true">✳</span>
                 </div>
                 <div className="project-card-body">
