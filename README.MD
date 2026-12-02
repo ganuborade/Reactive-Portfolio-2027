@@ -23,7 +23,7 @@ Vite is configured for this repository's project-page URL, `https://ganuborade.g
 
 - React components and interactions: `src/App.jsx`
 - Responsive styles and motion: `src/styles/style.css`
-- Static assets: `public/images/` and `Resume2026.pdf`
+- Static assets: `public/images/` and `public/Resume2026.pdf`
 - Contact form: Google Forms
 
 There is no backend or database. The contact button opens the linked Google Form.
