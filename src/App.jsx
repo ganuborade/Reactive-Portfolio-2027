@@ -39,16 +39,16 @@ const projects = [
       { label: 'Core Java Basic Programs', url: 'https://github.com/ganuborade/Core-Java-Basic-programs' },
     ],
   },
-  {
-    number: '04',
-    title: 'Portfolio Website 2.0',
-    description:
-      'A new portfolio experiment exploring a more polished way to present my work.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'Frontend',
-    github: 'https://github.com/ganuborade/Reactive-Portfolio-2027',
-    live: 'https://ganuborade.github.io/Reactive-Portfolio-2027/',
-  },
+  // {
+  //   number: '04',
+  //   title: 'Portfolio Website 2.0',
+  //   description:
+  //     'A new portfolio experiment exploring a more polished way to present my work.',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'Frontend',
+  //   github: 'https://github.com/ganuborade/Reactive-Portfolio-2027',
+  //   live: 'https://ganuborade.github.io/Reactive-Portfolio-2027/',
+  // },
   //  {
   //   number: '05',
   //   title: 'AutoAttend',
@@ -81,7 +81,7 @@ const projects = [
   //   live: 'https://ganuborade.github.io/portfolio.website2.0/',
   // },
  {
-    number: '05',
+    number: '04',
     title: 'Mathur Giri Maharaj Math Sansthan',
     description:
       'A full-stack community portal for events, announcements, galleries, committee members, and financial records.',
