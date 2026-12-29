@@ -49,39 +49,39 @@ const projects = [
     github: 'https://github.com/ganuborade/Reactive-Portfolio-2027',
     live: 'https://ganuborade.github.io/Reactive-Portfolio-2027/',
   },
-   {
-    number: '05',
-    title: 'AutoAttend',
-    description:
-      'A webcam-based face recognition attendance system designed to make recording student attendance more automatic.',
-    stack: ['Python', 'Flask', 'OpenCV'],
-    category: 'Full stack',
-    github: 'https://github.com/ganuborade/AutoAttend-Face-Recognition',
-    live: 'https://autoattend-face-recognition.onrender.com/',
-    featured: true,
-  },
-  {
-    number: '06',
-    title: 'My Village Portal',
-    description:
-      'A modern community portal that makes local information and services easier to find.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'Frontend',
-    github: 'https://github.com/ganuborade/my-village-portal',
-    live: 'https://ganuborade.github.io/my-village-portal/',
-  },
-  {
-    number: '07',
-    title: 'Portfolio Website 1.0',
-    description:
-      'An earlier portfolio experiment the ',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'Frontend',
-    github: 'https://github.com/ganuborade/portfolio.website2.0',
-    live: 'https://ganuborade.github.io/portfolio.website2.0/',
-  },
+  //  {
+  //   number: '05',
+  //   title: 'AutoAttend',
+  //   description:
+  //     'A webcam-based face recognition attendance system designed to make recording student attendance more automatic.',
+  //   stack: ['Python', 'Flask', 'OpenCV'],
+  //   category: 'Full stack',
+  //   github: 'https://github.com/ganuborade/AutoAttend-Face-Recognition',
+  //   live: 'https://autoattend-face-recognition.onrender.com/',
+  //   featured: true,
+  // },
+  // {
+  //   number: '06',
+  //   title: 'My Village Portal',
+  //   description:
+  //     'A modern community portal that makes local information and services easier to find.',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'Frontend',
+  //   github: 'https://github.com/ganuborade/my-village-portal',
+  //   live: 'https://ganuborade.github.io/my-village-portal/',
+  // },
+  // {
+  //   number: '07',
+  //   title: 'Portfolio Website 1.0',
+  //   description:
+  //     'An earlier portfolio experiment the ',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'Frontend',
+  //   github: 'https://github.com/ganuborade/portfolio.website2.0',
+  //   live: 'https://ganuborade.github.io/portfolio.website2.0/',
+  // },
  {
-    number: '08',
+    number: '05',
     title: 'Mathur Giri Maharaj Math Sansthan',
     description:
       'A full-stack community portal for events, announcements, galleries, committee members, and financial records.',
@@ -91,46 +91,46 @@ const projects = [
     live: 'https://math-portal-9zgx.onrender.com/',
     featured: true,
   },
-  {
-    number: '09',
-    title: 'NexLayar Business Website',
-    description:
-      'A responsive business website concept for presenting web development services.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'Frontend',
-    github: 'https://github.com/ganuborade/nex_layar',
-    live: 'https://ganuborade.github.io/nex_layar/',
-  },
-  {
-    number: '10',
-    title: 'Currency Converter',
-    description:
-      'A compact utility for exploring currency conversion through a simple, approachable interface.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'JavaScript',
-    github: 'https://github.com/ganuborade/CurrencyConverterWebsite',
-    live: 'https://ganuborade.github.io/CurrencyConverterWebsite/',
-  },
-  {
-    number: '11',
-    title: 'Simple Interest Calculator',
-    description:
-      'A practical calculator that turns a familiar formula into a small, easy-to-use web tool.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'JavaScript',
-    github: 'https://github.com/ganuborade/Simple-Interest-Calculator',
-    live: 'https://ganuborade.github.io/Simple-Interest-Calculator/',
-  },
-  {
-    number: '12',
-    title: 'Math Portal — Static Edition',
-    description:
-      'A lightweight, database-free edition of a community portal, made for static GitHub Pages hosting.',
-    stack: ['HTML', 'CSS', 'GitHub Pages'],
-    category: 'Frontend',
-    github: 'https://github.com/ganuborade/math-portal',
-    live: 'https://nexlayer2026.github.io/nexLayer-math-portal/',
-  },
+  // {
+  //   number: '09',
+  //   title: 'NexLayar Business Website',
+  //   description:
+  //     'A responsive business website concept for presenting web development services.',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'Frontend',
+  //   github: 'https://github.com/ganuborade/nex_layar',
+  //   live: 'https://ganuborade.github.io/nex_layar/',
+  // },
+  // {
+  //   number: '10',
+  //   title: 'Currency Converter',
+  //   description:
+  //     'A compact utility for exploring currency conversion through a simple, approachable interface.',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'JavaScript',
+  //   github: 'https://github.com/ganuborade/CurrencyConverterWebsite',
+  //   live: 'https://ganuborade.github.io/CurrencyConverterWebsite/',
+  // },
+  // {
+  //   number: '11',
+  //   title: 'Simple Interest Calculator',
+  //   description:
+  //     'A practical calculator that turns a familiar formula into a small, easy-to-use web tool.',
+  //   stack: ['HTML', 'CSS', 'JavaScript'],
+  //   category: 'JavaScript',
+  //   github: 'https://github.com/ganuborade/Simple-Interest-Calculator',
+  //   live: 'https://ganuborade.github.io/Simple-Interest-Calculator/',
+  // },
+  // {
+  //   number: '12',
+  //   title: 'Math Portal — Static Edition',
+  //   description:
+  //     'A lightweight, database-free edition of a community portal, made for static GitHub Pages hosting.',
+  //   stack: ['HTML', 'CSS', 'GitHub Pages'],
+  //   category: 'Frontend',
+  //   github: 'https://github.com/ganuborade/math-portal',
+  //   live: 'https://nexlayer2026.github.io/nexLayer-math-portal/',
+  // },
 ];
 
 const skills = [
