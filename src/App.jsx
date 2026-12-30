@@ -137,7 +137,7 @@ const skills = [
   { title: 'Frontend', items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'] },
   { title: 'Backend', items: ['Java', 'Spring Boot', 'SpringDataJPA', 'Microservices', 'Spring MVC', 'RESTAPI', 'Spring Security','Hibernate', 'JPA'] },
   { title: 'Data & Cloud', items: ['MySQL', 'Oracle SQL', 'AWS', 'Docker','Linux Commands'] },
-  { title: 'Workflow', items: ['Git & GitHub', 'JUnit', 'Mokito','VS Code','PostMan', 'Eclipse','Loggers'] },
+  { title: 'Workflow', items: ['Git & GitHub', 'JUnit', 'Mockito','VS Code','PostMan', 'Eclipse','Loggers'] },
 ];
 
 const milestones = [
